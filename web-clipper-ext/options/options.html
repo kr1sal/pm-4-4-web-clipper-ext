@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Настройки Web Clipper</title>
+  <style>
+    body { font: 14px/1.5 system-ui, sans-serif; padding: 16px; min-width: 320px; }
+    label { display: block; margin: 12px 0; }
+    #status { min-height: 1.4em; color: #1b5e20; }
+  </style>
+</head>
+<body>
+  <h1>Настройки</h1>
+  <form id="settings-form">
+    <label>Цвет бейджа: <input type="color" id="badgeColor" name="badgeColor"></label>
+    <label>Максимум записей (10-200): <input type="number" id="maxItems" name="maxItems" min="10" max="200" step="1" required></label>
+    <label><input type="checkbox" id="autoMarkRead" name="autoMarkRead"> Автоматически отмечать запись прочитанной при переходе по ссылке</label>
+    <button type="submit">Сохранить</button>
+  </form>
+  <p id="status" role="status"></p>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
